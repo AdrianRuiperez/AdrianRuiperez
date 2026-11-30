@@ -24,7 +24,7 @@
 ---
 <div align="center">
     
- ![gif de presentacion](https://i.giphy.com/HeDLTI576bBgA.webp)
+ ![gif de presentacion](https://tenor.com/es/view/dbz-strong-sky-gif-14611436)
     
 </div>
 
