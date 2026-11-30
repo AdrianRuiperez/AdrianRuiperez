@@ -21,6 +21,8 @@
 ---
 > Aristóteles: "*Las raíces de la educación son amargas, pero la fruta es dulce🌱*"
 
+![Gif](https://tenor.com/es/search/goku-ssj3-gifs)
+
 <!--
 **AdrianRuiperez/AdrianRuiperez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
